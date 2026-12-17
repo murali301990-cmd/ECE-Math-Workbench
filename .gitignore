@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+release/
+dist/
+Dist_Portable_Package/
+*.exe
+*.log
+.env*
+.DS_Store
+Thumbs.db
